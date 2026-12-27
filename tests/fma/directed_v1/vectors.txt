@@ -1,0 +1,47 @@
+DIRECTED FMA TEST VECTORS
+==================================================
+
+Set 1: Normal arithmetic
+A =      2.0 (0x40000000)
+B =      3.0 (0x40400000)
+C =      1.0 (0x3f800000)
+
+Set 2: Negative first operand
+A =     -2.0 (0xc0000000)
+B =      3.0 (0x40400000)
+C =      1.0 (0x3f800000)
+
+Set 3: Negative second operand
+A =      2.0 (0x40000000)
+B =     -3.0 (0xc0400000)
+C =      1.0 (0x3f800000)
+
+Set 4: Two negative operands
+A =     -2.0 (0xc0000000)
+B =     -3.0 (0xc0400000)
+C =      1.0 (0x3f800000)
+
+Set 5: Exact cancellation
+A =      2.0 (0x40000000)
+B =      3.0 (0x40400000)
+C =     -6.0 (0xc0c00000)
+
+Set 6: Partial cancellation
+A =      2.0 (0x40000000)
+B =      3.0 (0x40400000)
+C =     -5.5 (0xc0b00000)
+
+Set 7: Zero operand
+A =      0.0 (0x00000000)
+B =      3.0 (0x40400000)
+C =      1.0 (0x3f800000)
+
+Set 8: Large exponent difference
+A =      1.0 (0x3f800000)
+B =      1.0 (0x3f800000)
+C =   1024.0 (0x44800000)
+
+==================================================
+Total operand sets: 8
+Arithmetic instructions: 56
+Signature updates: 56

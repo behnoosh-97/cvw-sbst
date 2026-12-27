@@ -1,0 +1,361 @@
+FMA MULTIPLIER CANDIDATE PATTERNS
+==================================================
+
+Pattern 1: All zeros
+Fraction:    00000000000000000000000
+Significand: 100000000000000000000000
+IEEE 754:    0x3f800000
+Decimal:     1.0000000000
+Number of 1s: 1
+
+Pattern 2: All ones
+Fraction:    11111111111111111111111
+Significand: 111111111111111111111111
+IEEE 754:    0x3fffffff
+Decimal:     1.9999998808
+Number of 1s: 24
+
+Pattern 3: Alternating A
+Fraction:    01010101010101010101010
+Significand: 101010101010101010101010
+IEEE 754:    0x3faaaaaa
+Decimal:     1.3333332539
+Number of 1s: 12
+
+Pattern 4: Alternating B
+Fraction:    10101010101010101010101
+Significand: 110101010101010101010101
+IEEE 754:    0x3fd55555
+Decimal:     1.6666666269
+Number of 1s: 13
+
+Pattern 5: Walking one - bit 0
+Fraction:    00000000000000000000001
+Significand: 100000000000000000000001
+IEEE 754:    0x3f800001
+Decimal:     1.0000001192
+Number of 1s: 2
+
+Pattern 6: Walking one - bit 1
+Fraction:    00000000000000000000010
+Significand: 100000000000000000000010
+IEEE 754:    0x3f800002
+Decimal:     1.0000002384
+Number of 1s: 2
+
+Pattern 7: Walking one - bit 2
+Fraction:    00000000000000000000100
+Significand: 100000000000000000000100
+IEEE 754:    0x3f800004
+Decimal:     1.0000004768
+Number of 1s: 2
+
+Pattern 8: Walking one - bit 3
+Fraction:    00000000000000000001000
+Significand: 100000000000000000001000
+IEEE 754:    0x3f800008
+Decimal:     1.0000009537
+Number of 1s: 2
+
+Pattern 9: Walking one - bit 4
+Fraction:    00000000000000000010000
+Significand: 100000000000000000010000
+IEEE 754:    0x3f800010
+Decimal:     1.0000019073
+Number of 1s: 2
+
+Pattern 10: Walking one - bit 5
+Fraction:    00000000000000000100000
+Significand: 100000000000000000100000
+IEEE 754:    0x3f800020
+Decimal:     1.0000038147
+Number of 1s: 2
+
+Pattern 11: Walking one - bit 6
+Fraction:    00000000000000001000000
+Significand: 100000000000000001000000
+IEEE 754:    0x3f800040
+Decimal:     1.0000076294
+Number of 1s: 2
+
+Pattern 12: Walking one - bit 7
+Fraction:    00000000000000010000000
+Significand: 100000000000000010000000
+IEEE 754:    0x3f800080
+Decimal:     1.0000152588
+Number of 1s: 2
+
+Pattern 13: Walking one - bit 8
+Fraction:    00000000000000100000000
+Significand: 100000000000000100000000
+IEEE 754:    0x3f800100
+Decimal:     1.0000305176
+Number of 1s: 2
+
+Pattern 14: Walking one - bit 9
+Fraction:    00000000000001000000000
+Significand: 100000000000001000000000
+IEEE 754:    0x3f800200
+Decimal:     1.0000610352
+Number of 1s: 2
+
+Pattern 15: Walking one - bit 10
+Fraction:    00000000000010000000000
+Significand: 100000000000010000000000
+IEEE 754:    0x3f800400
+Decimal:     1.0001220703
+Number of 1s: 2
+
+Pattern 16: Walking one - bit 11
+Fraction:    00000000000100000000000
+Significand: 100000000000100000000000
+IEEE 754:    0x3f800800
+Decimal:     1.0002441406
+Number of 1s: 2
+
+Pattern 17: Walking one - bit 12
+Fraction:    00000000001000000000000
+Significand: 100000000001000000000000
+IEEE 754:    0x3f801000
+Decimal:     1.0004882812
+Number of 1s: 2
+
+Pattern 18: Walking one - bit 13
+Fraction:    00000000010000000000000
+Significand: 100000000010000000000000
+IEEE 754:    0x3f802000
+Decimal:     1.0009765625
+Number of 1s: 2
+
+Pattern 19: Walking one - bit 14
+Fraction:    00000000100000000000000
+Significand: 100000000100000000000000
+IEEE 754:    0x3f804000
+Decimal:     1.0019531250
+Number of 1s: 2
+
+Pattern 20: Walking one - bit 15
+Fraction:    00000001000000000000000
+Significand: 100000001000000000000000
+IEEE 754:    0x3f808000
+Decimal:     1.0039062500
+Number of 1s: 2
+
+Pattern 21: Walking one - bit 16
+Fraction:    00000010000000000000000
+Significand: 100000010000000000000000
+IEEE 754:    0x3f810000
+Decimal:     1.0078125000
+Number of 1s: 2
+
+Pattern 22: Walking one - bit 17
+Fraction:    00000100000000000000000
+Significand: 100000100000000000000000
+IEEE 754:    0x3f820000
+Decimal:     1.0156250000
+Number of 1s: 2
+
+Pattern 23: Walking one - bit 18
+Fraction:    00001000000000000000000
+Significand: 100001000000000000000000
+IEEE 754:    0x3f840000
+Decimal:     1.0312500000
+Number of 1s: 2
+
+Pattern 24: Walking one - bit 19
+Fraction:    00010000000000000000000
+Significand: 100010000000000000000000
+IEEE 754:    0x3f880000
+Decimal:     1.0625000000
+Number of 1s: 2
+
+Pattern 25: Walking one - bit 20
+Fraction:    00100000000000000000000
+Significand: 100100000000000000000000
+IEEE 754:    0x3f900000
+Decimal:     1.1250000000
+Number of 1s: 2
+
+Pattern 26: Walking one - bit 21
+Fraction:    01000000000000000000000
+Significand: 101000000000000000000000
+IEEE 754:    0x3fa00000
+Decimal:     1.2500000000
+Number of 1s: 2
+
+Pattern 27: Walking one - bit 22
+Fraction:    10000000000000000000000
+Significand: 110000000000000000000000
+IEEE 754:    0x3fc00000
+Decimal:     1.5000000000
+Number of 1s: 2
+
+Pattern 28: Walking zero - bit 0
+Fraction:    11111111111111111111110
+Significand: 111111111111111111111110
+IEEE 754:    0x3ffffffe
+Decimal:     1.9999997616
+Number of 1s: 23
+
+Pattern 29: Walking zero - bit 1
+Fraction:    11111111111111111111101
+Significand: 111111111111111111111101
+IEEE 754:    0x3ffffffd
+Decimal:     1.9999996424
+Number of 1s: 23
+
+Pattern 30: Walking zero - bit 2
+Fraction:    11111111111111111111011
+Significand: 111111111111111111111011
+IEEE 754:    0x3ffffffb
+Decimal:     1.9999994040
+Number of 1s: 23
+
+Pattern 31: Walking zero - bit 3
+Fraction:    11111111111111111110111
+Significand: 111111111111111111110111
+IEEE 754:    0x3ffffff7
+Decimal:     1.9999989271
+Number of 1s: 23
+
+Pattern 32: Walking zero - bit 4
+Fraction:    11111111111111111101111
+Significand: 111111111111111111101111
+IEEE 754:    0x3fffffef
+Decimal:     1.9999979734
+Number of 1s: 23
+
+Pattern 33: Walking zero - bit 5
+Fraction:    11111111111111111011111
+Significand: 111111111111111111011111
+IEEE 754:    0x3fffffdf
+Decimal:     1.9999960661
+Number of 1s: 23
+
+Pattern 34: Walking zero - bit 6
+Fraction:    11111111111111110111111
+Significand: 111111111111111110111111
+IEEE 754:    0x3fffffbf
+Decimal:     1.9999922514
+Number of 1s: 23
+
+Pattern 35: Walking zero - bit 7
+Fraction:    11111111111111101111111
+Significand: 111111111111111101111111
+IEEE 754:    0x3fffff7f
+Decimal:     1.9999846220
+Number of 1s: 23
+
+Pattern 36: Walking zero - bit 8
+Fraction:    11111111111111011111111
+Significand: 111111111111111011111111
+IEEE 754:    0x3ffffeff
+Decimal:     1.9999693632
+Number of 1s: 23
+
+Pattern 37: Walking zero - bit 9
+Fraction:    11111111111110111111111
+Significand: 111111111111110111111111
+IEEE 754:    0x3ffffdff
+Decimal:     1.9999388456
+Number of 1s: 23
+
+Pattern 38: Walking zero - bit 10
+Fraction:    11111111111101111111111
+Significand: 111111111111101111111111
+IEEE 754:    0x3ffffbff
+Decimal:     1.9998778105
+Number of 1s: 23
+
+Pattern 39: Walking zero - bit 11
+Fraction:    11111111111011111111111
+Significand: 111111111111011111111111
+IEEE 754:    0x3ffff7ff
+Decimal:     1.9997557402
+Number of 1s: 23
+
+Pattern 40: Walking zero - bit 12
+Fraction:    11111111110111111111111
+Significand: 111111111110111111111111
+IEEE 754:    0x3fffefff
+Decimal:     1.9995115995
+Number of 1s: 23
+
+Pattern 41: Walking zero - bit 13
+Fraction:    11111111101111111111111
+Significand: 111111111101111111111111
+IEEE 754:    0x3fffdfff
+Decimal:     1.9990233183
+Number of 1s: 23
+
+Pattern 42: Walking zero - bit 14
+Fraction:    11111111011111111111111
+Significand: 111111111011111111111111
+IEEE 754:    0x3fffbfff
+Decimal:     1.9980467558
+Number of 1s: 23
+
+Pattern 43: Walking zero - bit 15
+Fraction:    11111110111111111111111
+Significand: 111111110111111111111111
+IEEE 754:    0x3fff7fff
+Decimal:     1.9960936308
+Number of 1s: 23
+
+Pattern 44: Walking zero - bit 16
+Fraction:    11111101111111111111111
+Significand: 111111101111111111111111
+IEEE 754:    0x3ffeffff
+Decimal:     1.9921873808
+Number of 1s: 23
+
+Pattern 45: Walking zero - bit 17
+Fraction:    11111011111111111111111
+Significand: 111111011111111111111111
+IEEE 754:    0x3ffdffff
+Decimal:     1.9843748808
+Number of 1s: 23
+
+Pattern 46: Walking zero - bit 18
+Fraction:    11110111111111111111111
+Significand: 111110111111111111111111
+IEEE 754:    0x3ffbffff
+Decimal:     1.9687498808
+Number of 1s: 23
+
+Pattern 47: Walking zero - bit 19
+Fraction:    11101111111111111111111
+Significand: 111101111111111111111111
+IEEE 754:    0x3ff7ffff
+Decimal:     1.9374998808
+Number of 1s: 23
+
+Pattern 48: Walking zero - bit 20
+Fraction:    11011111111111111111111
+Significand: 111011111111111111111111
+IEEE 754:    0x3fefffff
+Decimal:     1.8749998808
+Number of 1s: 23
+
+Pattern 49: Walking zero - bit 21
+Fraction:    10111111111111111111111
+Significand: 110111111111111111111111
+IEEE 754:    0x3fdfffff
+Decimal:     1.7499998808
+Number of 1s: 23
+
+Pattern 50: Walking zero - bit 22
+Fraction:    01111111111111111111111
+Significand: 101111111111111111111111
+IEEE 754:    0x3fbfffff
+Decimal:     1.4999998808
+Number of 1s: 23
+
+==================================================
+Basic patterns: 4
+Walking-one patterns: 23
+Walking-zero patterns: 23
+Total patterns: 50
+All patterns are unique.
+Every fraction bit takes both 0 and 1.
+All verification checks passed.

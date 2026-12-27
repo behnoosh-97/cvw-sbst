@@ -1,0 +1,841 @@
+FMA SIGN SELF-TEST - VERSION 1
+============================================================
+
+Total test vectors: 44
+
+Vector 1: fmadd.s
+--------------------------------------------------
+OpCtrl = 000
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 0
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +10
+Result bits = 0x41200000
+
+Vector 2: fmadd.s
+--------------------------------------------------
+OpCtrl = 000
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 1
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 3: fmadd.s
+--------------------------------------------------
+OpCtrl = 000
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 0
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 4: fmadd.s
+--------------------------------------------------
+OpCtrl = 000
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 1
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -10
+Result bits = 0xc1200000
+
+Vector 5: fmadd.s
+--------------------------------------------------
+OpCtrl = 000
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 0
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 6: fmadd.s
+--------------------------------------------------
+OpCtrl = 000
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 1
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -10
+Result bits = 0xc1200000
+
+Vector 7: fmadd.s
+--------------------------------------------------
+OpCtrl = 000
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 0
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +10
+Result bits = 0x41200000
+
+Vector 8: fmadd.s
+--------------------------------------------------
+OpCtrl = 000
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 1
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 9: fmsub.s
+--------------------------------------------------
+OpCtrl = 001
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 0
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 10: fmsub.s
+--------------------------------------------------
+OpCtrl = 001
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 1
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +10
+Result bits = 0x41200000
+
+Vector 11: fmsub.s
+--------------------------------------------------
+OpCtrl = 001
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 0
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -10
+Result bits = 0xc1200000
+
+Vector 12: fmsub.s
+--------------------------------------------------
+OpCtrl = 001
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 1
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 13: fmsub.s
+--------------------------------------------------
+OpCtrl = 001
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 0
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -10
+Result bits = 0xc1200000
+
+Vector 14: fmsub.s
+--------------------------------------------------
+OpCtrl = 001
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 1
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 15: fmsub.s
+--------------------------------------------------
+OpCtrl = 001
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 0
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 16: fmsub.s
+--------------------------------------------------
+OpCtrl = 001
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 1
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +10
+Result bits = 0x41200000
+
+Vector 17: fnmsub.s
+--------------------------------------------------
+OpCtrl = 010
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 0
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 18: fnmsub.s
+--------------------------------------------------
+OpCtrl = 010
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 1
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -10
+Result bits = 0xc1200000
+
+Vector 19: fnmsub.s
+--------------------------------------------------
+OpCtrl = 010
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 0
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +10
+Result bits = 0x41200000
+
+Vector 20: fnmsub.s
+--------------------------------------------------
+OpCtrl = 010
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 1
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 21: fnmsub.s
+--------------------------------------------------
+OpCtrl = 010
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 0
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +10
+Result bits = 0x41200000
+
+Vector 22: fnmsub.s
+--------------------------------------------------
+OpCtrl = 010
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 1
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 23: fnmsub.s
+--------------------------------------------------
+OpCtrl = 010
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 0
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 24: fnmsub.s
+--------------------------------------------------
+OpCtrl = 010
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 1
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -10
+Result bits = 0xc1200000
+
+Vector 25: fnmadd.s
+--------------------------------------------------
+OpCtrl = 011
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 0
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -10
+Result bits = 0xc1200000
+
+Vector 26: fnmadd.s
+--------------------------------------------------
+OpCtrl = 011
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 1
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 27: fnmadd.s
+--------------------------------------------------
+OpCtrl = 011
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 0
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 28: fnmadd.s
+--------------------------------------------------
+OpCtrl = 011
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 1
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +10
+Result bits = 0x41200000
+
+Vector 29: fnmadd.s
+--------------------------------------------------
+OpCtrl = 011
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 0
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 30: fnmadd.s
+--------------------------------------------------
+OpCtrl = 011
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 1
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +10
+Result bits = 0x41200000
+
+Vector 31: fnmadd.s
+--------------------------------------------------
+OpCtrl = 011
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 0
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -10
+Result bits = 0xc1200000
+
+Vector 32: fnmadd.s
+--------------------------------------------------
+OpCtrl = 011
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 1
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 33: fmul.s
+--------------------------------------------------
+OpCtrl = 100
+
+X = +2 (0x40000000)
+Y = +3 (0x40400000)
+Z = +0 (0x00000000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 0
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +6
+Result bits = 0x40c00000
+
+Vector 34: fmul.s
+--------------------------------------------------
+OpCtrl = 100
+
+X = +2 (0x40000000)
+Y = -3 (0xc0400000)
+Z = +0 (0x00000000)
+
+Xs   = 0
+Ys   = 1
+Zs   = 0
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -6
+Result bits = 0xc0c00000
+
+Vector 35: fmul.s
+--------------------------------------------------
+OpCtrl = 100
+
+X = -2 (0xc0000000)
+Y = +3 (0x40400000)
+Z = +0 (0x00000000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 0
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = -6
+Result bits = 0xc0c00000
+
+Vector 36: fmul.s
+--------------------------------------------------
+OpCtrl = 100
+
+X = -2 (0xc0000000)
+Y = -3 (0xc0400000)
+Z = +0 (0x00000000)
+
+Xs   = 1
+Ys   = 1
+Zs   = 0
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +6
+Result bits = 0x40c00000
+
+Vector 37: fadd.s
+--------------------------------------------------
+OpCtrl = 110
+
+X = +2 (0x40000000)
+Y = +1 (0x3f800000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 0
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +6
+Result bits = 0x40c00000
+
+Vector 38: fadd.s
+--------------------------------------------------
+OpCtrl = 110
+
+X = +2 (0x40000000)
+Y = +1 (0x3f800000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 1
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 39: fadd.s
+--------------------------------------------------
+OpCtrl = 110
+
+X = -2 (0xc0000000)
+Y = +1 (0x3f800000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 0
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+
+Vector 40: fadd.s
+--------------------------------------------------
+OpCtrl = 110
+
+X = -2 (0xc0000000)
+Y = +1 (0x3f800000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 1
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -6
+Result bits = 0xc0c00000
+
+Vector 41: fsub.s
+--------------------------------------------------
+OpCtrl = 111
+
+X = +2 (0x40000000)
+Y = +1 (0x3f800000)
+Z = +4 (0x40800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 0
+
+Ps   = 0
+As   = 1
+InvA = 1
+
+Expected result = -2
+Result bits = 0xc0000000
+
+Vector 42: fsub.s
+--------------------------------------------------
+OpCtrl = 111
+
+X = +2 (0x40000000)
+Y = +1 (0x3f800000)
+Z = -4 (0xc0800000)
+
+Xs   = 0
+Ys   = 0
+Zs   = 1
+
+Ps   = 0
+As   = 0
+InvA = 0
+
+Expected result = +6
+Result bits = 0x40c00000
+
+Vector 43: fsub.s
+--------------------------------------------------
+OpCtrl = 111
+
+X = -2 (0xc0000000)
+Y = +1 (0x3f800000)
+Z = +4 (0x40800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 0
+
+Ps   = 1
+As   = 1
+InvA = 0
+
+Expected result = -6
+Result bits = 0xc0c00000
+
+Vector 44: fsub.s
+--------------------------------------------------
+OpCtrl = 111
+
+X = -2 (0xc0000000)
+Y = +1 (0x3f800000)
+Z = -4 (0xc0800000)
+
+Xs   = 1
+Ys   = 0
+Zs   = 1
+
+Ps   = 1
+As   = 0
+InvA = 1
+
+Expected result = +2
+Result bits = 0x40000000
+

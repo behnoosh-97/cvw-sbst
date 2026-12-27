@@ -1,0 +1,868 @@
+FMA EXPONENT TEST VECTORS
+============================================================
+
+Vector 1: A: Variable Xe, fixed Ye
+Xe:         1 (00000001)
+Ye:       127 (01111111)
+X IEEE:   0x00800000
+Y IEEE:   0x3f800000
+X value:  1.1754943508e-38
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 2: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:         1 (00000001)
+X IEEE:   0x3f800000
+Y IEEE:   0x00800000
+X value:  1.0000000000e+00
+Y value:  1.1754943508e-38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 3: A: Variable Xe, fixed Ye / A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       127 (01111111)
+X IEEE:   0x3f800000
+Y IEEE:   0x3f800000
+X value:  1.0000000000e+00
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       127
+Pe bits:  0001111111
+
+Vector 4: A: Variable Xe, fixed Ye
+Xe:       128 (10000000)
+Ye:       127 (01111111)
+X IEEE:   0x40000000
+Y IEEE:   0x3f800000
+X value:  2.0000000000e+00
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       128
+Pe bits:  0010000000
+
+Vector 5: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       128 (10000000)
+X IEEE:   0x3f800000
+Y IEEE:   0x40000000
+X value:  1.0000000000e+00
+Y value:  2.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       128
+Pe bits:  0010000000
+
+Vector 6: A: Variable Xe, fixed Ye
+Xe:       254 (11111110)
+Ye:       127 (01111111)
+X IEEE:   0x7f000000
+Y IEEE:   0x3f800000
+X value:  1.7014118346e+38
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       254
+Pe bits:  0011111110
+
+Vector 7: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       254 (11111110)
+X IEEE:   0x3f800000
+Y IEEE:   0x7f000000
+X value:  1.0000000000e+00
+Y value:  1.7014118346e+38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       254
+Pe bits:  0011111110
+
+Vector 8: A: Variable Xe, fixed Ye
+Xe:        85 (01010101)
+Ye:       127 (01111111)
+X IEEE:   0x2a800000
+Y IEEE:   0x3f800000
+X value:  2.2737367544e-13
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       85
+Pe bits:  0001010101
+
+Vector 9: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:        85 (01010101)
+X IEEE:   0x3f800000
+Y IEEE:   0x2a800000
+X value:  1.0000000000e+00
+Y value:  2.2737367544e-13
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       85
+Pe bits:  0001010101
+
+Vector 10: A: Variable Xe, fixed Ye
+Xe:       170 (10101010)
+Ye:       127 (01111111)
+X IEEE:   0x55000000
+Y IEEE:   0x3f800000
+X value:  8.7960930222e+12
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       170
+Pe bits:  0010101010
+
+Vector 11: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       170 (10101010)
+X IEEE:   0x3f800000
+Y IEEE:   0x55000000
+X value:  1.0000000000e+00
+Y value:  8.7960930222e+12
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       170
+Pe bits:  0010101010
+
+Vector 12: A: Variable Xe, fixed Ye
+Xe:         2 (00000010)
+Ye:       127 (01111111)
+X IEEE:   0x01000000
+Y IEEE:   0x3f800000
+X value:  2.3509887016e-38
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       2
+Pe bits:  0000000010
+
+Vector 13: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:         2 (00000010)
+X IEEE:   0x3f800000
+Y IEEE:   0x01000000
+X value:  1.0000000000e+00
+Y value:  2.3509887016e-38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       2
+Pe bits:  0000000010
+
+Vector 14: A: Variable Xe, fixed Ye
+Xe:         4 (00000100)
+Ye:       127 (01111111)
+X IEEE:   0x02000000
+Y IEEE:   0x3f800000
+X value:  9.4039548066e-38
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       4
+Pe bits:  0000000100
+
+Vector 15: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:         4 (00000100)
+X IEEE:   0x3f800000
+Y IEEE:   0x02000000
+X value:  1.0000000000e+00
+Y value:  9.4039548066e-38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       4
+Pe bits:  0000000100
+
+Vector 16: A: Variable Xe, fixed Ye
+Xe:         8 (00001000)
+Ye:       127 (01111111)
+X IEEE:   0x04000000
+Y IEEE:   0x3f800000
+X value:  1.5046327691e-36
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       8
+Pe bits:  0000001000
+
+Vector 17: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:         8 (00001000)
+X IEEE:   0x3f800000
+Y IEEE:   0x04000000
+X value:  1.0000000000e+00
+Y value:  1.5046327691e-36
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       8
+Pe bits:  0000001000
+
+Vector 18: A: Variable Xe, fixed Ye
+Xe:        16 (00010000)
+Ye:       127 (01111111)
+X IEEE:   0x08000000
+Y IEEE:   0x3f800000
+X value:  3.8518598888e-34
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       16
+Pe bits:  0000010000
+
+Vector 19: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:        16 (00010000)
+X IEEE:   0x3f800000
+Y IEEE:   0x08000000
+X value:  1.0000000000e+00
+Y value:  3.8518598888e-34
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       16
+Pe bits:  0000010000
+
+Vector 20: A: Variable Xe, fixed Ye
+Xe:        32 (00100000)
+Ye:       127 (01111111)
+X IEEE:   0x10000000
+Y IEEE:   0x3f800000
+X value:  2.5243548967e-29
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       32
+Pe bits:  0000100000
+
+Vector 21: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:        32 (00100000)
+X IEEE:   0x3f800000
+Y IEEE:   0x10000000
+X value:  1.0000000000e+00
+Y value:  2.5243548967e-29
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       32
+Pe bits:  0000100000
+
+Vector 22: A: Variable Xe, fixed Ye
+Xe:        64 (01000000)
+Ye:       127 (01111111)
+X IEEE:   0x20000000
+Y IEEE:   0x3f800000
+X value:  1.0842021725e-19
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       64
+Pe bits:  0001000000
+
+Vector 23: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:        64 (01000000)
+X IEEE:   0x3f800000
+Y IEEE:   0x20000000
+X value:  1.0000000000e+00
+Y value:  1.0842021725e-19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       64
+Pe bits:  0001000000
+
+Vector 24: A: Variable Xe, fixed Ye
+Xe:       253 (11111101)
+Ye:       127 (01111111)
+X IEEE:   0x7e800000
+Y IEEE:   0x3f800000
+X value:  8.5070591730e+37
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       253
+Pe bits:  0011111101
+
+Vector 25: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       253 (11111101)
+X IEEE:   0x3f800000
+Y IEEE:   0x7e800000
+X value:  1.0000000000e+00
+Y value:  8.5070591730e+37
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       253
+Pe bits:  0011111101
+
+Vector 26: A: Variable Xe, fixed Ye
+Xe:       251 (11111011)
+Ye:       127 (01111111)
+X IEEE:   0x7d800000
+Y IEEE:   0x3f800000
+X value:  2.1267647933e+37
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       251
+Pe bits:  0011111011
+
+Vector 27: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       251 (11111011)
+X IEEE:   0x3f800000
+Y IEEE:   0x7d800000
+X value:  1.0000000000e+00
+Y value:  2.1267647933e+37
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       251
+Pe bits:  0011111011
+
+Vector 28: A: Variable Xe, fixed Ye
+Xe:       247 (11110111)
+Ye:       127 (01111111)
+X IEEE:   0x7b800000
+Y IEEE:   0x3f800000
+X value:  1.3292279958e+36
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       247
+Pe bits:  0011110111
+
+Vector 29: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       247 (11110111)
+X IEEE:   0x3f800000
+Y IEEE:   0x7b800000
+X value:  1.0000000000e+00
+Y value:  1.3292279958e+36
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       247
+Pe bits:  0011110111
+
+Vector 30: A: Variable Xe, fixed Ye
+Xe:       239 (11101111)
+Ye:       127 (01111111)
+X IEEE:   0x77800000
+Y IEEE:   0x3f800000
+X value:  5.1922968585e+33
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       239
+Pe bits:  0011101111
+
+Vector 31: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       239 (11101111)
+X IEEE:   0x3f800000
+Y IEEE:   0x77800000
+X value:  1.0000000000e+00
+Y value:  5.1922968585e+33
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       239
+Pe bits:  0011101111
+
+Vector 32: A: Variable Xe, fixed Ye
+Xe:       223 (11011111)
+Ye:       127 (01111111)
+X IEEE:   0x6f800000
+Y IEEE:   0x3f800000
+X value:  7.9228162514e+28
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       223
+Pe bits:  0011011111
+
+Vector 33: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       223 (11011111)
+X IEEE:   0x3f800000
+Y IEEE:   0x6f800000
+X value:  1.0000000000e+00
+Y value:  7.9228162514e+28
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       223
+Pe bits:  0011011111
+
+Vector 34: A: Variable Xe, fixed Ye
+Xe:       191 (10111111)
+Ye:       127 (01111111)
+X IEEE:   0x5f800000
+Y IEEE:   0x3f800000
+X value:  1.8446744074e+19
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       191
+Pe bits:  0010111111
+
+Vector 35: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       191 (10111111)
+X IEEE:   0x3f800000
+Y IEEE:   0x5f800000
+X value:  1.0000000000e+00
+Y value:  1.8446744074e+19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       191
+Pe bits:  0010111111
+
+Vector 36: A: Variable Xe, fixed Ye
+Xe:       126 (01111110)
+Ye:       127 (01111111)
+X IEEE:   0x3f000000
+Y IEEE:   0x3f800000
+X value:  5.0000000000e-01
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       126
+Pe bits:  0001111110
+
+Vector 37: A: Fixed Xe, variable Ye
+Xe:       127 (01111111)
+Ye:       126 (01111110)
+X IEEE:   0x3f800000
+Y IEEE:   0x3f000000
+X value:  1.0000000000e+00
+Y value:  5.0000000000e-01
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       126
+Pe bits:  0001111110
+
+Vector 38: A: Variable Xe, fixed Ye / B: Carry propagation - swapped
+Xe:       129 (10000001)
+Ye:       127 (01111111)
+X IEEE:   0x40800000
+Y IEEE:   0x3f800000
+X value:  4.0000000000e+00
+Y value:  1.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       129
+Pe bits:  0010000001
+
+Vector 39: A: Fixed Xe, variable Ye / B: Carry propagation
+Xe:       127 (01111111)
+Ye:       129 (10000001)
+X IEEE:   0x3f800000
+Y IEEE:   0x40800000
+X value:  1.0000000000e+00
+Y value:  4.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       129
+Pe bits:  0010000001
+
+Vector 40: B: Carry propagation
+Xe:        15 (00001111)
+Ye:       113 (01110001)
+X IEEE:   0x07800000
+Y IEEE:   0x38800000
+X value:  1.9259299444e-34
+Y value:  6.1035156250e-05
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 41: B: Carry propagation - swapped
+Xe:       113 (01110001)
+Ye:        15 (00001111)
+X IEEE:   0x38800000
+Y IEEE:   0x07800000
+X value:  6.1035156250e-05
+Y value:  1.9259299444e-34
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 42: B: Carry propagation
+Xe:        31 (00011111)
+Ye:        97 (01100001)
+X IEEE:   0x0f800000
+Y IEEE:   0x30800000
+X value:  1.2621774484e-29
+Y value:  9.3132257462e-10
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 43: B: Carry propagation - swapped
+Xe:        97 (01100001)
+Ye:        31 (00011111)
+X IEEE:   0x30800000
+Y IEEE:   0x0f800000
+X value:  9.3132257462e-10
+Y value:  1.2621774484e-29
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 44: B: Carry propagation
+Xe:        63 (00111111)
+Ye:        65 (01000001)
+X IEEE:   0x1f800000
+Y IEEE:   0x20800000
+X value:  5.4210108624e-20
+Y value:  2.1684043450e-19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 45: B: Carry propagation - swapped
+Xe:        65 (01000001)
+Ye:        63 (00111111)
+X IEEE:   0x20800000
+Y IEEE:   0x1f800000
+X value:  2.1684043450e-19
+Y value:  5.4210108624e-20
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 46: B: Carry propagation
+Xe:       191 (10111111)
+Ye:        65 (01000001)
+X IEEE:   0x5f800000
+Y IEEE:   0x20800000
+X value:  1.8446744074e+19
+Y value:  2.1684043450e-19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       129
+Pe bits:  0010000001
+
+Vector 47: B: Carry propagation - swapped
+Xe:        65 (01000001)
+Ye:       191 (10111111)
+X IEEE:   0x20800000
+Y IEEE:   0x5f800000
+X value:  2.1684043450e-19
+Y value:  1.8446744074e+19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       129
+Pe bits:  0010000001
+
+Vector 48: B: Carry propagation
+Xe:       254 (11111110)
+Ye:         2 (00000010)
+X IEEE:   0x7f000000
+Y IEEE:   0x01000000
+X value:  1.7014118346e+38
+Y value:  2.3509887016e-38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       129
+Pe bits:  0010000001
+
+Vector 49: B: Carry propagation - swapped
+Xe:         2 (00000010)
+Ye:       254 (11111110)
+X IEEE:   0x01000000
+Y IEEE:   0x7f000000
+X value:  2.3509887016e-38
+Y value:  1.7014118346e+38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       129
+Pe bits:  0010000001
+
+Vector 50: C: Bias boundary
+Xe:        63 (00111111)
+Ye:        63 (00111111)
+X IEEE:   0x1f800000
+Y IEEE:   0x1f800000
+X value:  5.4210108624e-20
+Y value:  5.4210108624e-20
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       -1
+Pe bits:  1111111111
+
+Vector 51: C: Bias boundary
+Xe:        63 (00111111)
+Ye:        64 (01000000)
+X IEEE:   0x1f800000
+Y IEEE:   0x20000000
+X value:  5.4210108624e-20
+Y value:  1.0842021725e-19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       0
+Pe bits:  0000000000
+
+Vector 52: C: Bias boundary - swapped
+Xe:        64 (01000000)
+Ye:        63 (00111111)
+X IEEE:   0x20000000
+Y IEEE:   0x1f800000
+X value:  1.0842021725e-19
+Y value:  5.4210108624e-20
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       0
+Pe bits:  0000000000
+
+Vector 53: C: Bias boundary
+Xe:        64 (01000000)
+Ye:        64 (01000000)
+X IEEE:   0x20000000
+Y IEEE:   0x20000000
+X value:  1.0842021725e-19
+Y value:  1.0842021725e-19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       1
+Pe bits:  0000000001
+
+Vector 54: C: Bias boundary
+Xe:        64 (01000000)
+Ye:        65 (01000001)
+X IEEE:   0x20000000
+Y IEEE:   0x20800000
+X value:  1.0842021725e-19
+Y value:  2.1684043450e-19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       2
+Pe bits:  0000000010
+
+Vector 55: C: Bias boundary - swapped
+Xe:        65 (01000001)
+Ye:        64 (01000000)
+X IEEE:   0x20800000
+Y IEEE:   0x20000000
+X value:  2.1684043450e-19
+Y value:  1.0842021725e-19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       2
+Pe bits:  0000000010
+
+Vector 56: D: Extended exponent
+Xe:         1 (00000001)
+Ye:         1 (00000001)
+X IEEE:   0x00800000
+Y IEEE:   0x00800000
+X value:  1.1754943508e-38
+Y value:  1.1754943508e-38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       -125
+Pe bits:  1110000011
+
+Vector 57: D: Extended exponent
+Xe:         1 (00000001)
+Ye:       125 (01111101)
+X IEEE:   0x00800000
+Y IEEE:   0x3e800000
+X value:  1.1754943508e-38
+Y value:  2.5000000000e-01
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       -1
+Pe bits:  1111111111
+
+Vector 58: D: Extended exponent - swapped
+Xe:       125 (01111101)
+Ye:         1 (00000001)
+X IEEE:   0x3e800000
+Y IEEE:   0x00800000
+X value:  2.5000000000e-01
+Y value:  1.1754943508e-38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       -1
+Pe bits:  1111111111
+
+Vector 59: D: Extended exponent
+Xe:       191 (10111111)
+Ye:       191 (10111111)
+X IEEE:   0x5f800000
+Y IEEE:   0x5f800000
+X value:  1.8446744074e+19
+Y value:  1.8446744074e+19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       255
+Pe bits:  0011111111
+
+Vector 60: D: Extended exponent
+Xe:       192 (11000000)
+Ye:       191 (10111111)
+X IEEE:   0x60000000
+Y IEEE:   0x5f800000
+X value:  3.6893488147e+19
+Y value:  1.8446744074e+19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       256
+Pe bits:  0100000000
+
+Vector 61: D: Extended exponent - swapped
+Xe:       191 (10111111)
+Ye:       192 (11000000)
+X IEEE:   0x5f800000
+Y IEEE:   0x60000000
+X value:  1.8446744074e+19
+Y value:  3.6893488147e+19
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       256
+Pe bits:  0100000000
+
+Vector 62: D: Extended exponent
+Xe:       254 (11111110)
+Ye:       254 (11111110)
+X IEEE:   0x7f000000
+Y IEEE:   0x7f000000
+X value:  1.7014118346e+38
+Y value:  1.7014118346e+38
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       381
+Pe bits:  0101111101
+
+Vector 63: E: Neither operand zero
+Xe:       128 (10000000)
+Ye:       129 (10000001)
+X IEEE:   0x40000000
+Y IEEE:   0x40800000
+X value:  2.0000000000e+00
+Y value:  4.0000000000e+00
+XZero:    0
+YZero:    0
+PZero:    0
+Pe:       130
+Pe bits:  0010000010
+
+Vector 64: E: X is zero
+Xe:         0 (00000000)
+Ye:       129 (10000001)
+X IEEE:   0x00000000
+Y IEEE:   0x40800000
+X value:  0.0000000000e+00
+Y value:  4.0000000000e+00
+XZero:    1
+YZero:    0
+PZero:    1
+Pe:       0
+Pe bits:  0000000000
+
+Vector 65: E: Y is zero
+Xe:       128 (10000000)
+Ye:         0 (00000000)
+X IEEE:   0x40000000
+Y IEEE:   0x00000000
+X value:  2.0000000000e+00
+Y value:  0.0000000000e+00
+XZero:    0
+YZero:    1
+PZero:    1
+Pe:       0
+Pe bits:  0000000000
+
+Vector 66: E: Both operands zero
+Xe:         0 (00000000)
+Ye:         0 (00000000)
+X IEEE:   0x00000000
+Y IEEE:   0x00000000
+X value:  0.0000000000e+00
+Y value:  0.0000000000e+00
+XZero:    1
+YZero:    1
+PZero:    1
+Pe:       0
+Pe bits:  0000000000
+
+============================================================
+Total unique vectors: 66
+Minimum Pe: -125
+Maximum Pe: 381
+All four zero-flag combinations included.
+Every expected Pe bit takes both 0 and 1.
+All vector verification checks passed.

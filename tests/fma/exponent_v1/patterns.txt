@@ -1,0 +1,170 @@
+FMA EXPONENT CANDIDATE PATTERNS
+==================================================
+
+Pattern 1: Minimum normal / Walking one - bit 0
+Exponent binary:   00000001
+Biased exponent:   1
+Actual exponent:   -126
+IEEE 754:          0x00800000
+Decimal:           1.1754943508e-38
+Number of 1s:      1
+
+Pattern 2: Bias / Walking zero - bit 7 / Bias boundary
+Exponent binary:   01111111
+Biased exponent:   127
+Actual exponent:   0
+IEEE 754:          0x3f800000
+Decimal:           1.0000000000e+00
+Number of 1s:      7
+
+Pattern 3: Bias + 1 / Walking one - bit 7 / Bias boundary
+Exponent binary:   10000000
+Biased exponent:   128
+Actual exponent:   1
+IEEE 754:          0x40000000
+Decimal:           2.0000000000e+00
+Number of 1s:      1
+
+Pattern 4: Maximum normal / Walking zero - bit 0
+Exponent binary:   11111110
+Biased exponent:   254
+Actual exponent:   127
+IEEE 754:          0x7f000000
+Decimal:           1.7014118346e+38
+Number of 1s:      7
+
+Pattern 5: Alternating A
+Exponent binary:   01010101
+Biased exponent:   85
+Actual exponent:   -42
+IEEE 754:          0x2a800000
+Decimal:           2.2737367544e-13
+Number of 1s:      4
+
+Pattern 6: Alternating B
+Exponent binary:   10101010
+Biased exponent:   170
+Actual exponent:   43
+IEEE 754:          0x55000000
+Decimal:           8.7960930222e+12
+Number of 1s:      4
+
+Pattern 7: Walking one - bit 1
+Exponent binary:   00000010
+Biased exponent:   2
+Actual exponent:   -125
+IEEE 754:          0x01000000
+Decimal:           2.3509887016e-38
+Number of 1s:      1
+
+Pattern 8: Walking one - bit 2
+Exponent binary:   00000100
+Biased exponent:   4
+Actual exponent:   -123
+IEEE 754:          0x02000000
+Decimal:           9.4039548066e-38
+Number of 1s:      1
+
+Pattern 9: Walking one - bit 3
+Exponent binary:   00001000
+Biased exponent:   8
+Actual exponent:   -119
+IEEE 754:          0x04000000
+Decimal:           1.5046327691e-36
+Number of 1s:      1
+
+Pattern 10: Walking one - bit 4
+Exponent binary:   00010000
+Biased exponent:   16
+Actual exponent:   -111
+IEEE 754:          0x08000000
+Decimal:           3.8518598888e-34
+Number of 1s:      1
+
+Pattern 11: Walking one - bit 5
+Exponent binary:   00100000
+Biased exponent:   32
+Actual exponent:   -95
+IEEE 754:          0x10000000
+Decimal:           2.5243548967e-29
+Number of 1s:      1
+
+Pattern 12: Walking one - bit 6
+Exponent binary:   01000000
+Biased exponent:   64
+Actual exponent:   -63
+IEEE 754:          0x20000000
+Decimal:           1.0842021725e-19
+Number of 1s:      1
+
+Pattern 13: Walking zero - bit 1
+Exponent binary:   11111101
+Biased exponent:   253
+Actual exponent:   126
+IEEE 754:          0x7e800000
+Decimal:           8.5070591730e+37
+Number of 1s:      7
+
+Pattern 14: Walking zero - bit 2
+Exponent binary:   11111011
+Biased exponent:   251
+Actual exponent:   124
+IEEE 754:          0x7d800000
+Decimal:           2.1267647933e+37
+Number of 1s:      7
+
+Pattern 15: Walking zero - bit 3
+Exponent binary:   11110111
+Biased exponent:   247
+Actual exponent:   120
+IEEE 754:          0x7b800000
+Decimal:           1.3292279958e+36
+Number of 1s:      7
+
+Pattern 16: Walking zero - bit 4
+Exponent binary:   11101111
+Biased exponent:   239
+Actual exponent:   112
+IEEE 754:          0x77800000
+Decimal:           5.1922968585e+33
+Number of 1s:      7
+
+Pattern 17: Walking zero - bit 5
+Exponent binary:   11011111
+Biased exponent:   223
+Actual exponent:   96
+IEEE 754:          0x6f800000
+Decimal:           7.9228162514e+28
+Number of 1s:      7
+
+Pattern 18: Walking zero - bit 6
+Exponent binary:   10111111
+Biased exponent:   191
+Actual exponent:   64
+IEEE 754:          0x5f800000
+Decimal:           1.8446744074e+19
+Number of 1s:      7
+
+Pattern 19: Bias boundary
+Exponent binary:   01111110
+Biased exponent:   126
+Actual exponent:   -1
+IEEE 754:          0x3f000000
+Decimal:           5.0000000000e-01
+Number of 1s:      6
+
+Pattern 20: Bias boundary
+Exponent binary:   10000001
+Biased exponent:   129
+Actual exponent:   2
+IEEE 754:          0x40800000
+Decimal:           4.0000000000e+00
+Number of 1s:      2
+
+==================================================
+Original candidate entries: 26
+Unique exponent patterns: 20
+Duplicates removed: 6
+All exponents represent normal operands.
+Every exponent bit takes both 0 and 1.
+All verification checks passed.

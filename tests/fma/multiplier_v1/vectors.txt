@@ -1,0 +1,874 @@
+FMA MULTIPLIER TEST VECTORS
+==================================================
+
+Vector 1: All zeros x All zeros
+A: 0x3f800000
+B: 0x3f800000
+A significand: 100000000000000000000000
+B significand: 100000000000000000000000
+A decimal: 1.0000000000
+B decimal: 1.0000000000
+
+Vector 2: All zeros x All ones
+A: 0x3f800000
+B: 0x3fffffff
+A significand: 100000000000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0000000000
+B decimal: 1.9999998808
+
+Vector 3: All zeros x Alternating A
+A: 0x3f800000
+B: 0x3faaaaaa
+A significand: 100000000000000000000000
+B significand: 101010101010101010101010
+A decimal: 1.0000000000
+B decimal: 1.3333332539
+
+Vector 4: All zeros x Alternating B
+A: 0x3f800000
+B: 0x3fd55555
+A significand: 100000000000000000000000
+B significand: 110101010101010101010101
+A decimal: 1.0000000000
+B decimal: 1.6666666269
+
+Vector 5: All ones x All zeros
+A: 0x3fffffff
+B: 0x3f800000
+A significand: 111111111111111111111111
+B significand: 100000000000000000000000
+A decimal: 1.9999998808
+B decimal: 1.0000000000
+
+Vector 6: All ones x All ones
+A: 0x3fffffff
+B: 0x3fffffff
+A significand: 111111111111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9999998808
+B decimal: 1.9999998808
+
+Vector 7: All ones x Alternating A
+A: 0x3fffffff
+B: 0x3faaaaaa
+A significand: 111111111111111111111111
+B significand: 101010101010101010101010
+A decimal: 1.9999998808
+B decimal: 1.3333332539
+
+Vector 8: All ones x Alternating B
+A: 0x3fffffff
+B: 0x3fd55555
+A significand: 111111111111111111111111
+B significand: 110101010101010101010101
+A decimal: 1.9999998808
+B decimal: 1.6666666269
+
+Vector 9: Alternating A x All zeros
+A: 0x3faaaaaa
+B: 0x3f800000
+A significand: 101010101010101010101010
+B significand: 100000000000000000000000
+A decimal: 1.3333332539
+B decimal: 1.0000000000
+
+Vector 10: Alternating A x All ones
+A: 0x3faaaaaa
+B: 0x3fffffff
+A significand: 101010101010101010101010
+B significand: 111111111111111111111111
+A decimal: 1.3333332539
+B decimal: 1.9999998808
+
+Vector 11: Alternating A x Alternating A
+A: 0x3faaaaaa
+B: 0x3faaaaaa
+A significand: 101010101010101010101010
+B significand: 101010101010101010101010
+A decimal: 1.3333332539
+B decimal: 1.3333332539
+
+Vector 12: Alternating A x Alternating B
+A: 0x3faaaaaa
+B: 0x3fd55555
+A significand: 101010101010101010101010
+B significand: 110101010101010101010101
+A decimal: 1.3333332539
+B decimal: 1.6666666269
+
+Vector 13: Alternating B x All zeros
+A: 0x3fd55555
+B: 0x3f800000
+A significand: 110101010101010101010101
+B significand: 100000000000000000000000
+A decimal: 1.6666666269
+B decimal: 1.0000000000
+
+Vector 14: Alternating B x All ones
+A: 0x3fd55555
+B: 0x3fffffff
+A significand: 110101010101010101010101
+B significand: 111111111111111111111111
+A decimal: 1.6666666269
+B decimal: 1.9999998808
+
+Vector 15: Alternating B x Alternating A
+A: 0x3fd55555
+B: 0x3faaaaaa
+A significand: 110101010101010101010101
+B significand: 101010101010101010101010
+A decimal: 1.6666666269
+B decimal: 1.3333332539
+
+Vector 16: Alternating B x Alternating B
+A: 0x3fd55555
+B: 0x3fd55555
+A significand: 110101010101010101010101
+B significand: 110101010101010101010101
+A decimal: 1.6666666269
+B decimal: 1.6666666269
+
+Vector 17: Walking one - bit 0 x All ones
+A: 0x3f800001
+B: 0x3fffffff
+A significand: 100000000000000000000001
+B significand: 111111111111111111111111
+A decimal: 1.0000001192
+B decimal: 1.9999998808
+
+Vector 18: All ones x Walking one - bit 0
+A: 0x3fffffff
+B: 0x3f800001
+A significand: 111111111111111111111111
+B significand: 100000000000000000000001
+A decimal: 1.9999998808
+B decimal: 1.0000001192
+
+Vector 19: Walking one - bit 1 x All ones
+A: 0x3f800002
+B: 0x3fffffff
+A significand: 100000000000000000000010
+B significand: 111111111111111111111111
+A decimal: 1.0000002384
+B decimal: 1.9999998808
+
+Vector 20: All ones x Walking one - bit 1
+A: 0x3fffffff
+B: 0x3f800002
+A significand: 111111111111111111111111
+B significand: 100000000000000000000010
+A decimal: 1.9999998808
+B decimal: 1.0000002384
+
+Vector 21: Walking one - bit 2 x All ones
+A: 0x3f800004
+B: 0x3fffffff
+A significand: 100000000000000000000100
+B significand: 111111111111111111111111
+A decimal: 1.0000004768
+B decimal: 1.9999998808
+
+Vector 22: All ones x Walking one - bit 2
+A: 0x3fffffff
+B: 0x3f800004
+A significand: 111111111111111111111111
+B significand: 100000000000000000000100
+A decimal: 1.9999998808
+B decimal: 1.0000004768
+
+Vector 23: Walking one - bit 3 x All ones
+A: 0x3f800008
+B: 0x3fffffff
+A significand: 100000000000000000001000
+B significand: 111111111111111111111111
+A decimal: 1.0000009537
+B decimal: 1.9999998808
+
+Vector 24: All ones x Walking one - bit 3
+A: 0x3fffffff
+B: 0x3f800008
+A significand: 111111111111111111111111
+B significand: 100000000000000000001000
+A decimal: 1.9999998808
+B decimal: 1.0000009537
+
+Vector 25: Walking one - bit 4 x All ones
+A: 0x3f800010
+B: 0x3fffffff
+A significand: 100000000000000000010000
+B significand: 111111111111111111111111
+A decimal: 1.0000019073
+B decimal: 1.9999998808
+
+Vector 26: All ones x Walking one - bit 4
+A: 0x3fffffff
+B: 0x3f800010
+A significand: 111111111111111111111111
+B significand: 100000000000000000010000
+A decimal: 1.9999998808
+B decimal: 1.0000019073
+
+Vector 27: Walking one - bit 5 x All ones
+A: 0x3f800020
+B: 0x3fffffff
+A significand: 100000000000000000100000
+B significand: 111111111111111111111111
+A decimal: 1.0000038147
+B decimal: 1.9999998808
+
+Vector 28: All ones x Walking one - bit 5
+A: 0x3fffffff
+B: 0x3f800020
+A significand: 111111111111111111111111
+B significand: 100000000000000000100000
+A decimal: 1.9999998808
+B decimal: 1.0000038147
+
+Vector 29: Walking one - bit 6 x All ones
+A: 0x3f800040
+B: 0x3fffffff
+A significand: 100000000000000001000000
+B significand: 111111111111111111111111
+A decimal: 1.0000076294
+B decimal: 1.9999998808
+
+Vector 30: All ones x Walking one - bit 6
+A: 0x3fffffff
+B: 0x3f800040
+A significand: 111111111111111111111111
+B significand: 100000000000000001000000
+A decimal: 1.9999998808
+B decimal: 1.0000076294
+
+Vector 31: Walking one - bit 7 x All ones
+A: 0x3f800080
+B: 0x3fffffff
+A significand: 100000000000000010000000
+B significand: 111111111111111111111111
+A decimal: 1.0000152588
+B decimal: 1.9999998808
+
+Vector 32: All ones x Walking one - bit 7
+A: 0x3fffffff
+B: 0x3f800080
+A significand: 111111111111111111111111
+B significand: 100000000000000010000000
+A decimal: 1.9999998808
+B decimal: 1.0000152588
+
+Vector 33: Walking one - bit 8 x All ones
+A: 0x3f800100
+B: 0x3fffffff
+A significand: 100000000000000100000000
+B significand: 111111111111111111111111
+A decimal: 1.0000305176
+B decimal: 1.9999998808
+
+Vector 34: All ones x Walking one - bit 8
+A: 0x3fffffff
+B: 0x3f800100
+A significand: 111111111111111111111111
+B significand: 100000000000000100000000
+A decimal: 1.9999998808
+B decimal: 1.0000305176
+
+Vector 35: Walking one - bit 9 x All ones
+A: 0x3f800200
+B: 0x3fffffff
+A significand: 100000000000001000000000
+B significand: 111111111111111111111111
+A decimal: 1.0000610352
+B decimal: 1.9999998808
+
+Vector 36: All ones x Walking one - bit 9
+A: 0x3fffffff
+B: 0x3f800200
+A significand: 111111111111111111111111
+B significand: 100000000000001000000000
+A decimal: 1.9999998808
+B decimal: 1.0000610352
+
+Vector 37: Walking one - bit 10 x All ones
+A: 0x3f800400
+B: 0x3fffffff
+A significand: 100000000000010000000000
+B significand: 111111111111111111111111
+A decimal: 1.0001220703
+B decimal: 1.9999998808
+
+Vector 38: All ones x Walking one - bit 10
+A: 0x3fffffff
+B: 0x3f800400
+A significand: 111111111111111111111111
+B significand: 100000000000010000000000
+A decimal: 1.9999998808
+B decimal: 1.0001220703
+
+Vector 39: Walking one - bit 11 x All ones
+A: 0x3f800800
+B: 0x3fffffff
+A significand: 100000000000100000000000
+B significand: 111111111111111111111111
+A decimal: 1.0002441406
+B decimal: 1.9999998808
+
+Vector 40: All ones x Walking one - bit 11
+A: 0x3fffffff
+B: 0x3f800800
+A significand: 111111111111111111111111
+B significand: 100000000000100000000000
+A decimal: 1.9999998808
+B decimal: 1.0002441406
+
+Vector 41: Walking one - bit 12 x All ones
+A: 0x3f801000
+B: 0x3fffffff
+A significand: 100000000001000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0004882812
+B decimal: 1.9999998808
+
+Vector 42: All ones x Walking one - bit 12
+A: 0x3fffffff
+B: 0x3f801000
+A significand: 111111111111111111111111
+B significand: 100000000001000000000000
+A decimal: 1.9999998808
+B decimal: 1.0004882812
+
+Vector 43: Walking one - bit 13 x All ones
+A: 0x3f802000
+B: 0x3fffffff
+A significand: 100000000010000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0009765625
+B decimal: 1.9999998808
+
+Vector 44: All ones x Walking one - bit 13
+A: 0x3fffffff
+B: 0x3f802000
+A significand: 111111111111111111111111
+B significand: 100000000010000000000000
+A decimal: 1.9999998808
+B decimal: 1.0009765625
+
+Vector 45: Walking one - bit 14 x All ones
+A: 0x3f804000
+B: 0x3fffffff
+A significand: 100000000100000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0019531250
+B decimal: 1.9999998808
+
+Vector 46: All ones x Walking one - bit 14
+A: 0x3fffffff
+B: 0x3f804000
+A significand: 111111111111111111111111
+B significand: 100000000100000000000000
+A decimal: 1.9999998808
+B decimal: 1.0019531250
+
+Vector 47: Walking one - bit 15 x All ones
+A: 0x3f808000
+B: 0x3fffffff
+A significand: 100000001000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0039062500
+B decimal: 1.9999998808
+
+Vector 48: All ones x Walking one - bit 15
+A: 0x3fffffff
+B: 0x3f808000
+A significand: 111111111111111111111111
+B significand: 100000001000000000000000
+A decimal: 1.9999998808
+B decimal: 1.0039062500
+
+Vector 49: Walking one - bit 16 x All ones
+A: 0x3f810000
+B: 0x3fffffff
+A significand: 100000010000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0078125000
+B decimal: 1.9999998808
+
+Vector 50: All ones x Walking one - bit 16
+A: 0x3fffffff
+B: 0x3f810000
+A significand: 111111111111111111111111
+B significand: 100000010000000000000000
+A decimal: 1.9999998808
+B decimal: 1.0078125000
+
+Vector 51: Walking one - bit 17 x All ones
+A: 0x3f820000
+B: 0x3fffffff
+A significand: 100000100000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0156250000
+B decimal: 1.9999998808
+
+Vector 52: All ones x Walking one - bit 17
+A: 0x3fffffff
+B: 0x3f820000
+A significand: 111111111111111111111111
+B significand: 100000100000000000000000
+A decimal: 1.9999998808
+B decimal: 1.0156250000
+
+Vector 53: Walking one - bit 18 x All ones
+A: 0x3f840000
+B: 0x3fffffff
+A significand: 100001000000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0312500000
+B decimal: 1.9999998808
+
+Vector 54: All ones x Walking one - bit 18
+A: 0x3fffffff
+B: 0x3f840000
+A significand: 111111111111111111111111
+B significand: 100001000000000000000000
+A decimal: 1.9999998808
+B decimal: 1.0312500000
+
+Vector 55: Walking one - bit 19 x All ones
+A: 0x3f880000
+B: 0x3fffffff
+A significand: 100010000000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.0625000000
+B decimal: 1.9999998808
+
+Vector 56: All ones x Walking one - bit 19
+A: 0x3fffffff
+B: 0x3f880000
+A significand: 111111111111111111111111
+B significand: 100010000000000000000000
+A decimal: 1.9999998808
+B decimal: 1.0625000000
+
+Vector 57: Walking one - bit 20 x All ones
+A: 0x3f900000
+B: 0x3fffffff
+A significand: 100100000000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.1250000000
+B decimal: 1.9999998808
+
+Vector 58: All ones x Walking one - bit 20
+A: 0x3fffffff
+B: 0x3f900000
+A significand: 111111111111111111111111
+B significand: 100100000000000000000000
+A decimal: 1.9999998808
+B decimal: 1.1250000000
+
+Vector 59: Walking one - bit 21 x All ones
+A: 0x3fa00000
+B: 0x3fffffff
+A significand: 101000000000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.2500000000
+B decimal: 1.9999998808
+
+Vector 60: All ones x Walking one - bit 21
+A: 0x3fffffff
+B: 0x3fa00000
+A significand: 111111111111111111111111
+B significand: 101000000000000000000000
+A decimal: 1.9999998808
+B decimal: 1.2500000000
+
+Vector 61: Walking one - bit 22 x All ones
+A: 0x3fc00000
+B: 0x3fffffff
+A significand: 110000000000000000000000
+B significand: 111111111111111111111111
+A decimal: 1.5000000000
+B decimal: 1.9999998808
+
+Vector 62: All ones x Walking one - bit 22
+A: 0x3fffffff
+B: 0x3fc00000
+A significand: 111111111111111111111111
+B significand: 110000000000000000000000
+A decimal: 1.9999998808
+B decimal: 1.5000000000
+
+Vector 63: Walking zero - bit 0 x All ones
+A: 0x3ffffffe
+B: 0x3fffffff
+A significand: 111111111111111111111110
+B significand: 111111111111111111111111
+A decimal: 1.9999997616
+B decimal: 1.9999998808
+
+Vector 64: All ones x Walking zero - bit 0
+A: 0x3fffffff
+B: 0x3ffffffe
+A significand: 111111111111111111111111
+B significand: 111111111111111111111110
+A decimal: 1.9999998808
+B decimal: 1.9999997616
+
+Vector 65: Walking zero - bit 1 x All ones
+A: 0x3ffffffd
+B: 0x3fffffff
+A significand: 111111111111111111111101
+B significand: 111111111111111111111111
+A decimal: 1.9999996424
+B decimal: 1.9999998808
+
+Vector 66: All ones x Walking zero - bit 1
+A: 0x3fffffff
+B: 0x3ffffffd
+A significand: 111111111111111111111111
+B significand: 111111111111111111111101
+A decimal: 1.9999998808
+B decimal: 1.9999996424
+
+Vector 67: Walking zero - bit 2 x All ones
+A: 0x3ffffffb
+B: 0x3fffffff
+A significand: 111111111111111111111011
+B significand: 111111111111111111111111
+A decimal: 1.9999994040
+B decimal: 1.9999998808
+
+Vector 68: All ones x Walking zero - bit 2
+A: 0x3fffffff
+B: 0x3ffffffb
+A significand: 111111111111111111111111
+B significand: 111111111111111111111011
+A decimal: 1.9999998808
+B decimal: 1.9999994040
+
+Vector 69: Walking zero - bit 3 x All ones
+A: 0x3ffffff7
+B: 0x3fffffff
+A significand: 111111111111111111110111
+B significand: 111111111111111111111111
+A decimal: 1.9999989271
+B decimal: 1.9999998808
+
+Vector 70: All ones x Walking zero - bit 3
+A: 0x3fffffff
+B: 0x3ffffff7
+A significand: 111111111111111111111111
+B significand: 111111111111111111110111
+A decimal: 1.9999998808
+B decimal: 1.9999989271
+
+Vector 71: Walking zero - bit 4 x All ones
+A: 0x3fffffef
+B: 0x3fffffff
+A significand: 111111111111111111101111
+B significand: 111111111111111111111111
+A decimal: 1.9999979734
+B decimal: 1.9999998808
+
+Vector 72: All ones x Walking zero - bit 4
+A: 0x3fffffff
+B: 0x3fffffef
+A significand: 111111111111111111111111
+B significand: 111111111111111111101111
+A decimal: 1.9999998808
+B decimal: 1.9999979734
+
+Vector 73: Walking zero - bit 5 x All ones
+A: 0x3fffffdf
+B: 0x3fffffff
+A significand: 111111111111111111011111
+B significand: 111111111111111111111111
+A decimal: 1.9999960661
+B decimal: 1.9999998808
+
+Vector 74: All ones x Walking zero - bit 5
+A: 0x3fffffff
+B: 0x3fffffdf
+A significand: 111111111111111111111111
+B significand: 111111111111111111011111
+A decimal: 1.9999998808
+B decimal: 1.9999960661
+
+Vector 75: Walking zero - bit 6 x All ones
+A: 0x3fffffbf
+B: 0x3fffffff
+A significand: 111111111111111110111111
+B significand: 111111111111111111111111
+A decimal: 1.9999922514
+B decimal: 1.9999998808
+
+Vector 76: All ones x Walking zero - bit 6
+A: 0x3fffffff
+B: 0x3fffffbf
+A significand: 111111111111111111111111
+B significand: 111111111111111110111111
+A decimal: 1.9999998808
+B decimal: 1.9999922514
+
+Vector 77: Walking zero - bit 7 x All ones
+A: 0x3fffff7f
+B: 0x3fffffff
+A significand: 111111111111111101111111
+B significand: 111111111111111111111111
+A decimal: 1.9999846220
+B decimal: 1.9999998808
+
+Vector 78: All ones x Walking zero - bit 7
+A: 0x3fffffff
+B: 0x3fffff7f
+A significand: 111111111111111111111111
+B significand: 111111111111111101111111
+A decimal: 1.9999998808
+B decimal: 1.9999846220
+
+Vector 79: Walking zero - bit 8 x All ones
+A: 0x3ffffeff
+B: 0x3fffffff
+A significand: 111111111111111011111111
+B significand: 111111111111111111111111
+A decimal: 1.9999693632
+B decimal: 1.9999998808
+
+Vector 80: All ones x Walking zero - bit 8
+A: 0x3fffffff
+B: 0x3ffffeff
+A significand: 111111111111111111111111
+B significand: 111111111111111011111111
+A decimal: 1.9999998808
+B decimal: 1.9999693632
+
+Vector 81: Walking zero - bit 9 x All ones
+A: 0x3ffffdff
+B: 0x3fffffff
+A significand: 111111111111110111111111
+B significand: 111111111111111111111111
+A decimal: 1.9999388456
+B decimal: 1.9999998808
+
+Vector 82: All ones x Walking zero - bit 9
+A: 0x3fffffff
+B: 0x3ffffdff
+A significand: 111111111111111111111111
+B significand: 111111111111110111111111
+A decimal: 1.9999998808
+B decimal: 1.9999388456
+
+Vector 83: Walking zero - bit 10 x All ones
+A: 0x3ffffbff
+B: 0x3fffffff
+A significand: 111111111111101111111111
+B significand: 111111111111111111111111
+A decimal: 1.9998778105
+B decimal: 1.9999998808
+
+Vector 84: All ones x Walking zero - bit 10
+A: 0x3fffffff
+B: 0x3ffffbff
+A significand: 111111111111111111111111
+B significand: 111111111111101111111111
+A decimal: 1.9999998808
+B decimal: 1.9998778105
+
+Vector 85: Walking zero - bit 11 x All ones
+A: 0x3ffff7ff
+B: 0x3fffffff
+A significand: 111111111111011111111111
+B significand: 111111111111111111111111
+A decimal: 1.9997557402
+B decimal: 1.9999998808
+
+Vector 86: All ones x Walking zero - bit 11
+A: 0x3fffffff
+B: 0x3ffff7ff
+A significand: 111111111111111111111111
+B significand: 111111111111011111111111
+A decimal: 1.9999998808
+B decimal: 1.9997557402
+
+Vector 87: Walking zero - bit 12 x All ones
+A: 0x3fffefff
+B: 0x3fffffff
+A significand: 111111111110111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9995115995
+B decimal: 1.9999998808
+
+Vector 88: All ones x Walking zero - bit 12
+A: 0x3fffffff
+B: 0x3fffefff
+A significand: 111111111111111111111111
+B significand: 111111111110111111111111
+A decimal: 1.9999998808
+B decimal: 1.9995115995
+
+Vector 89: Walking zero - bit 13 x All ones
+A: 0x3fffdfff
+B: 0x3fffffff
+A significand: 111111111101111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9990233183
+B decimal: 1.9999998808
+
+Vector 90: All ones x Walking zero - bit 13
+A: 0x3fffffff
+B: 0x3fffdfff
+A significand: 111111111111111111111111
+B significand: 111111111101111111111111
+A decimal: 1.9999998808
+B decimal: 1.9990233183
+
+Vector 91: Walking zero - bit 14 x All ones
+A: 0x3fffbfff
+B: 0x3fffffff
+A significand: 111111111011111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9980467558
+B decimal: 1.9999998808
+
+Vector 92: All ones x Walking zero - bit 14
+A: 0x3fffffff
+B: 0x3fffbfff
+A significand: 111111111111111111111111
+B significand: 111111111011111111111111
+A decimal: 1.9999998808
+B decimal: 1.9980467558
+
+Vector 93: Walking zero - bit 15 x All ones
+A: 0x3fff7fff
+B: 0x3fffffff
+A significand: 111111110111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9960936308
+B decimal: 1.9999998808
+
+Vector 94: All ones x Walking zero - bit 15
+A: 0x3fffffff
+B: 0x3fff7fff
+A significand: 111111111111111111111111
+B significand: 111111110111111111111111
+A decimal: 1.9999998808
+B decimal: 1.9960936308
+
+Vector 95: Walking zero - bit 16 x All ones
+A: 0x3ffeffff
+B: 0x3fffffff
+A significand: 111111101111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9921873808
+B decimal: 1.9999998808
+
+Vector 96: All ones x Walking zero - bit 16
+A: 0x3fffffff
+B: 0x3ffeffff
+A significand: 111111111111111111111111
+B significand: 111111101111111111111111
+A decimal: 1.9999998808
+B decimal: 1.9921873808
+
+Vector 97: Walking zero - bit 17 x All ones
+A: 0x3ffdffff
+B: 0x3fffffff
+A significand: 111111011111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9843748808
+B decimal: 1.9999998808
+
+Vector 98: All ones x Walking zero - bit 17
+A: 0x3fffffff
+B: 0x3ffdffff
+A significand: 111111111111111111111111
+B significand: 111111011111111111111111
+A decimal: 1.9999998808
+B decimal: 1.9843748808
+
+Vector 99: Walking zero - bit 18 x All ones
+A: 0x3ffbffff
+B: 0x3fffffff
+A significand: 111110111111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9687498808
+B decimal: 1.9999998808
+
+Vector 100: All ones x Walking zero - bit 18
+A: 0x3fffffff
+B: 0x3ffbffff
+A significand: 111111111111111111111111
+B significand: 111110111111111111111111
+A decimal: 1.9999998808
+B decimal: 1.9687498808
+
+Vector 101: Walking zero - bit 19 x All ones
+A: 0x3ff7ffff
+B: 0x3fffffff
+A significand: 111101111111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.9374998808
+B decimal: 1.9999998808
+
+Vector 102: All ones x Walking zero - bit 19
+A: 0x3fffffff
+B: 0x3ff7ffff
+A significand: 111111111111111111111111
+B significand: 111101111111111111111111
+A decimal: 1.9999998808
+B decimal: 1.9374998808
+
+Vector 103: Walking zero - bit 20 x All ones
+A: 0x3fefffff
+B: 0x3fffffff
+A significand: 111011111111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.8749998808
+B decimal: 1.9999998808
+
+Vector 104: All ones x Walking zero - bit 20
+A: 0x3fffffff
+B: 0x3fefffff
+A significand: 111111111111111111111111
+B significand: 111011111111111111111111
+A decimal: 1.9999998808
+B decimal: 1.8749998808
+
+Vector 105: Walking zero - bit 21 x All ones
+A: 0x3fdfffff
+B: 0x3fffffff
+A significand: 110111111111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.7499998808
+B decimal: 1.9999998808
+
+Vector 106: All ones x Walking zero - bit 21
+A: 0x3fffffff
+B: 0x3fdfffff
+A significand: 111111111111111111111111
+B significand: 110111111111111111111111
+A decimal: 1.9999998808
+B decimal: 1.7499998808
+
+Vector 107: Walking zero - bit 22 x All ones
+A: 0x3fbfffff
+B: 0x3fffffff
+A significand: 101111111111111111111111
+B significand: 111111111111111111111111
+A decimal: 1.4999998808
+B decimal: 1.9999998808
+
+Vector 108: All ones x Walking zero - bit 22
+A: 0x3fffffff
+B: 0x3fbfffff
+A significand: 111111111111111111111111
+B significand: 101111111111111111111111
+A decimal: 1.9999998808
+B decimal: 1.4999998808
+
+==================================================
+Basic combinations: 16
+Walking-one combinations: 46
+Walking-zero combinations: 46
+Total vectors: 108
+All ordered operand pairs are unique.
+All verification checks passed.
